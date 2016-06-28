@@ -1,4 +1,4 @@
-[[Programming Documentation|home]]
+[[Apps & Bots Programming Documentation|home]]
 --------
 * [[Developing on the Test Bed]]
 * [[Developing on the App Dev Kit (Unofficial)]]
