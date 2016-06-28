@@ -1,5 +1,3 @@
-Programming Documentation
---------
 * [[Developing on the Test Bed]]
 * [[Developing on the App Dev Kit (Unofficial)]]
 * [Road Map - API Ideas](https://chaturbate.com/apps/docs/roadmap.html)
