@@ -1,0 +1,9 @@
+*Warning: The app dev kit is a 3rd party tool that chaturbate does not maintain. We also assume no liability for the app dev kit.*
+
+Below is a post from brandonxavier. He was kind enough to share his app dev code with us:
+
+    For aspiring app writers, such as myself, who get easily frustrated by the design, code, test, upload to testbed, test some more, debug, rinse-n- repeat cycle, I came up with a solution: an OFFLINE Chaturbate App/Bot runtime system. This is simply a set of software that basically implements the cb object, along with a number of supporting functions, for OFFLINE use only in YOUR browser. The ONLY thing it can do is run apps/bots - no video, no live chat, nothing else. Why? So the developer can have access to all his favorite debugging and development tools (IDEs, etc.) when developing/testing his/her code. Problems that could take hours to find groping around with cb.log messages (that methodology was great back in the 70's on my TRS-80 with MBASIC, but we've come a long way since then ;)) can be found in moments with proper debugging tools.
+
+    If you're interested in trying this out, it's available at github under my name (brandonxavier), repo name CB-AppDevKit (https://github.com/brandonxavier/CB-AppDevKit). Just grab a copy (you don't need git, you can get it via https), be sure to read the README, and let me know how it goes! It's 100% free, 100% open source, 100% pure JavaScript, and 100% safe (at no time does it ever attempt to access your network AT ALL - no servers are involved whatsoever). So give it a try and you may find your app/bot development times dropping dramatically . . .
+
+    Good luck and enjoy!
