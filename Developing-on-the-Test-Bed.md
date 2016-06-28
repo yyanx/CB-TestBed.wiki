@@ -1,9 +1,3 @@
-.. _Developing on the Test Bed:
-
-==========================
-Developing on the Test Bed
-==========================
-
 The testbed was set up as a place to create and try new apps. It is an isolated sandbox, with a standalone database.
 
 Here are some advantages over developing on the main site.
