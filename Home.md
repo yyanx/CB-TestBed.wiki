@@ -1,3 +1,6 @@
+Apps & Bots Programming Documentation
+==============================
+
 What are apps & bots?
 --------------
 Apps allows users to customize the chat room experience. You can alter
