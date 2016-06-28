@@ -34,7 +34,7 @@ a problem with the API itself or the backend infrastructure supporting it
 
 Programming Documentation
 --------
-* [[Developing on the Test Bed|testbed]]
+* [[Developing on the Test Bed]]
 * [[Developing on the App Dev Kit (Unofficial)|appdevkit]]
 * [Road Map - API Ideas](https://chaturbate.com/apps/docs/roadmap.html)
     * [Upcoming Feature](https://chaturbate.com/apps/docs/roadmap.html#upcoming-features)
