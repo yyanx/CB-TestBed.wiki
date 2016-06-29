@@ -32,7 +32,7 @@ cb.onMessage(function (message) {
 
 Example Output
 --------------
-```javascript
+```text
 Notice: {u'c': u'#494949', u'm': u'hello', u'user': u'testuser',
          u'f': u'default',  u'in_fanclub': False, u'has_tokens': False,
          u'is_mod': False, u'gender': u'm', u'tipped_recently': True}
