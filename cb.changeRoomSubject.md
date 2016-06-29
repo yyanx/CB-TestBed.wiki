@@ -1,4 +1,5 @@
-### cb.changeRoomSubject(new_subject) ###
+cb.changeRoomSubject(new_subject)
+==================
 
 This function is only available to apps, not bots.
 
