@@ -1,4 +1,5 @@
-### cb.drawPanel() ###
+cb.drawPanel()
+==================
 
 This function is only available to apps, not bots.
 
